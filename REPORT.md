@@ -1,4 +1,4 @@
-# Technosignature claims scorecard, December 2026: we checked every claim
+# Technosignature claims scorecard, December 2026: we checked every claim we found in three public feeds
 
 **What this is.**
 - We took 24 objects put forward in public, 1–13 December 2026, as infrared-excess technosignature,
@@ -23,12 +23,12 @@
 
 | control | expected (frozen) | got |
 |---|---|---|
-| C1: 6 known extreme debris disks (BD+20 307, HD 23514, TYC 8241-2652-1, ID8, HD 15407A, V488 Per) | excess reproduced; UNEXPLAINED + known disk | 6/6 reproduced. 5 UNEXPLAINED + K-DISK. ID8 SECURE as a young star (SIMBAD Y*O) |
+| C1: 6 known extreme debris disks (BD+20 307, HD 23514, TYC 8241-2652-1, ID8, HD 15407A, V488 Per) | excess reproduced; UNEXPLAINED + known disk | 6/6 reproduced. 5 UNEXPLAINED (4 with the K-DISK flag; V488 Per is not in Cotten & Song). ID8 SECURE as a young star (SIMBAD Y*O) |
 | C2: hot DOG W1814+3412 | colour flag | flagged; SECURE (NVSS + LoTSS radio, hot-DOG colours, SIMBAD QSO) |
 | C2: Lehmann case, declared before running | B2 blend flag | **failed**: UNEXPLAINED (section 4) |
 | C3: 20 random plain stars (seed 2026) | ≤ 2 false excesses | 0/20 (largest χ_W3 = 1.5). W3 only; not a clean hold-out (AMENDMENTS, D4 disclosure) |
 | C4: NEOWISE pipeline (run late, D12) | a variable YSO flagged, a constant star not | 1 of 1 measurable SPICY YSO flagged (2 of 3 N/A: crowded-field artefact flags); constant star not flagged |
-| extra: V1647 Ori through the full battery | — | SECURE young star |
+| extra: V1647 Ori through the full battery (role label `C4` in `scorecard.csv`, kept for history) | — | SECURE young star |
 
 **UNEXPLAINED is where real debris disks land: 5 of the 6 controls.**
 
@@ -53,23 +53,24 @@ This sorting is post hoc, which is why it is reported next to the frozen verdict
 
 | group | n | claims and the deciding numbers |
 |---|---|---|
-| **A. Excess not detected at the frozen threshold** | 5 | Hephaistos H, I, J (W3 S/N ≈ 2). F and G are marginal (combined χ 5.4 and 4.7, both bands positive). F also has a W3-bright galaxy 8.1" away carrying the flux in Tractor. G has a published VLBI radio AGN (arXiv:2501.05152) |
+| **A. Excess not detected at the frozen threshold** | 5 | Hephaistos H, I, J (W3 S/N ≈ 2). F and G are marginal (combined χ 5.4 and 4.7, both bands positive). F also has a W3-bright galaxy 8.1" away (Tractor W3 S/N 14). Its Tractor W4 is noise-dominated in this field (neighbours swing between −13σ and +20σ), so the on-star W4 value is not used. G has a published VLBI radio AGN (arXiv:2501.05152) |
 | **B. No star, or a galaxy by claim** | 3 | ELG-2, ELG-3 (galaxies; withdrawn by their discoverer; LoTSS radio). WISE J1258+2725 (no Gaia star within 2"; LoTSS radio and hot-DOG colours W1−W2 = 1.62; COMAi galaxies within 1.3–4.7") |
-| **C. Deblended photometry puts no excess on the star** | 3 | chief-4 (on-star χ = 2.5; a galaxy 9.1" away has W3 S/N 21.5, so SECURE). ELG-5 (on-star χ = −9.2; compact galaxies 1.6" and 2.1" away). chief-3 (on-star χ = −2.2; galaxies 12.3" and 15.0" away with W3 S/N 26 and 105, just outside the frozen 12" radius) |
-| **D. Deblend impossible or unreliable** | 4 | Hephaistos-C (the whole Legacy brick has no WISE forced photometry: excess seen in AllWISE only). CoRoT-102631100 (outside the Legacy footprint; AllWISE nb = 2). chief-2 (two degenerate Tractor models at the star, W3 +6631 / −6117 nmgy; a compact source 3–4" S in the residual image). chief-1 (on-star χ = 3.3, at the cut, in a crowded W3 field with sources 13–17" away up to S/N 76) |
-| **E. Excess on the star in the deblended data** | 9 | ELG-1 (χ 38), ELG-4 (36), Hestia-2 (83), Hestia-1 (44, f_star 0.65, W3 neighbour 5.4" away), Hephaistos-A (27), -B (15, f_star 0.46, neighbour 6.8"), -D (10, faint galaxy 3.0"), -E (11.5), Lehmann (18) |
+| **C. Deblended photometry puts no excess on the star** | 2 | chief-4 (on-star χ = 2.5; a galaxy 9.1" away has W3 S/N 21.5, so SECURE). chief-3 (on-star χ = −2.2; galaxies 12.3" and 15.0" away with W3 S/N 26 and 105, just outside the frozen 12" radius; AllWISE and Tractor disagree, and what carries the AllWISE excess is not shown) |
+| **D. Deblend impossible or unreliable** | 5 | ELG-5 (star 65% *below* its photosphere next to compact galaxies 1.6" and 2.1" away: the sum is fixed, the split is degenerate). Hephaistos-C (the whole Legacy brick has no WISE forced photometry: excess seen in AllWISE only). CoRoT-102631100 (outside the Legacy footprint; AllWISE nb = 2). chief-2 (two degenerate Tractor models at the star, W3 +6631 / −6117 nmgy; a compact source 3–4" S in the residual image). chief-1 (on-star χ = 3.3, at the cut; a PSF source 4.7" away with W3 S/N 10.1, and W3-bright sources 13–17" away up to S/N 76; optically masked in Legacy) |
+| **E1. Excess on the star; no W3 neighbour within 7"** | 6 | ELG-1 (χ 38), ELG-4 (36), Hestia-2 (83), Hephaistos-A (27), Hephaistos-E (11.5), Lehmann (18) |
+| **E2. Excess on the star but shared with a W3 neighbour within 7" (split partly degenerate)** | 3 | Hestia-1 (χ 44, f_star 0.65; the neighbour 5.4" away is the brighter star TYC 5314-1934-1, W3 S/N 47). Hephaistos-B (15, f_star 0.46; REX 6.8" away, S/N 14). Hephaistos-D (10; faint galaxy 3.0" away, S/N 5) |
 
-Caveats inside group E:
+Caveats inside group E (E1 and E2 together):
 - **Lehmann** has an unmodelled extended source 2–3" NE in the Legacy residual image, and its finder's own verdict
   is "false positive".
 - **Hephaistos-E** shows a possible compact residual within ~1".
 - **Hephaistos-A and -B** each have a RACS radio source consistent with the star's own position, which is not a
   demonstrated contaminant.
-- **Hestia-1 and Hephaistos-B** share their W3 flux with a neighbour.
+- **Saturation.** ELG-4, Hestia-2 and Hestia-1 are saturated in Legacy optical. B2 should have been N/A for them under the frozen text (D13). Their WISE forced fluxes are still reported.
 - **The clean cases.** ELG-1, ELG-4 and Hestia-2 have the excess on the star with no contaminant found by anything
   we ran. ELG-4 and Hestia-2 saturate in Legacy optical, so the residual-image check is uninformative for them.
 - **Warm dust is the default explanation** for all of group E. The discoverer of ELG-1 and ELG-4 now describes them
-  as warm debris-disk candidates (`claims/source_notes.md`).
+  the warm debris-disk reading: ELG-1 as a "warm debris-disk candidate", and for ELG-4 a warm circumstellar debris disk is "the leading natural interpretation" (`claims/source_notes.md`).
 
 ### 2c. NEOWISE (B5, informational; never decides a verdict)
 

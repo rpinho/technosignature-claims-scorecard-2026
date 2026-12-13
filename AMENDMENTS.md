@@ -137,3 +137,37 @@ a clean hold-out. C3 also tests W3 only: chi_W4 is NaN for 19 of 20 stars.
 - **So the test rests on the star's own Tractor flux.** A neighbour alone proves little; what carries weight is
   the star's own Tractor flux being photospheric while AllWISE shows an excess.
 - **Effect on reporting.** The frozen verdicts stay. The report gains a column for the deblended on-star excess.
+
+---
+# Round 3: response to referee round 2 (REFEREE_REPORT_r2.md, verdict MINOR REVISION), 2026-12-13
+
+No frozen verdict changes in this round.
+
+## D13 (disclosure): B2 ran on saturated or optically masked stars
+- The frozen text sets B2 to N/A "if the star is saturated or not in Tractor". `battery.py` has no saturation check.
+- Affected tier T stars, by Tractor r flux:
+  - ELG-4 (4665 nmgy), Hestia-2 (4161) and Hestia-1 (3404): saturated in r;
+  - chief-1 (flux_r = 0: optically masked).
+- The WISE forced fluxes do not depend on the optical saturation, so their on-star chi values are reported.
+- Under the literal frozen text, B2 would be N/A for these four:
+  - ELG-4, Hestia-2 and chief-1 stay UNEXPLAINED, because no other flag fires;
+  - Hestia-1 stays LIKELY via B1 nb=2.
+- So no verdict changes.
+
+## D7 addendum: practical effect
+With the survey position errors in D7, RAD-SECURE can in practice fire only for FIRST, VLASS or LoTSS matches, or
+through a literature VLBI entry. RACS and NVSS can only raise the soft flag RAD.
+
+## Report regrouping (post hoc section 2b), per referee findings 1, 2, 4 and 5
+- **ELG-5 moves from group C to group D.** Its star flux is 65% *below* photosphere next to positive neighbours
+  1.6" and 2.1" away. The data fix the sum of the fluxes, not how they split between the objects: a degenerate
+  deblend.
+- **Group E is split.**
+  - E1: excess on the star, no neighbour with W3 S/N ≥ 3 within 7".
+  - E2: excess on the star but shared with a W3 neighbour within 7" (Hestia-1, Hephaistos-B, Hephaistos-D).
+- **chief-1:** the PSF source at 4.7" with W3 S/N 10.1 is now named.
+- **Hephaistos-F:** its Tractor W4 is noted as noise-dominated.
+- **Wording:** the launch wording no longer says "a galaxy carries it" for chief-3.
+- **Reproducibility:** `requirements.txt` added. The Tractor bricks download automatically on first run
+  (`battery.tractor_file`).
+- **Role label:** V1647 Ori keeps role label `C4` in `out/scorecard.csv` for history. The frozen C4 is the D12 test.
