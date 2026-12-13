@@ -1,5 +1,7 @@
 # Technosignature claims scorecard, December 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25147066.svg)](https://doi.org/10.5281/zenodo.25147066)
+
 Between 1 and 13 December 2026, people posted 24 objects as infrared-excess technosignature, Dyson-sphere or
 waste-heat candidates. I took every one I found in three public feeds and ran them through one battery of tests,
 frozen before any claim was looked at:
