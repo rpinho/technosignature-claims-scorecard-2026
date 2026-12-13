@@ -13,7 +13,8 @@ OUT = f'{ROOT}/out/neowise'; os.makedirs(OUT, exist_ok=True)
 def controls(ra, dec, w2, n=30):
     q = f"""SELECT designation, ra, dec, w2mpro, w3snr FROM allwise_p3as_psd
     WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra},{dec},0.5))=1
-    AND w2mpro BETWEEN {w2-0.25} AND {w2+0.25} AND cc_flags='0000' AND ext_flg=0 AND (w3snr<3 OR w3snr IS NULL)"""
+    AND w2mpro BETWEEN {w2-0.25} AND {w2+0.25} AND cc_flags='0000' AND ext_flg=0
+    AND ((w3snr<3 OR w3snr IS NULL) OR (w2mpro - w3mpro) < 0.5)"""   # Amendment A1
     t = IRSA.run_sync(q, maxrec=100000).to_table().to_pandas()
     t['d'] = np.hypot((t.ra - ra) * math.cos(math.radians(dec)), t.dec - dec) * 3600
     t = t[t.d > 30]
