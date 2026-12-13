@@ -1,0 +1,9 @@
+{
+  "title": "Technosignature claims scorecard, December 2026: one frozen battery over every infrared-excess technosignature claim found in three public feeds",
+  "upload_type": "dataset",
+  "description": "24 infrared-excess objects publicly framed as technosignature or Dyson-style candidates (1-13 Dec 2026; Skydex, pharaouk/elg-discoveries, five objects relayed from X) run through one pre-registered battery (AllWISE photosphere excess, Legacy Surveys DR10 Tractor deblend, WISE AGN/hot-DOG colours, Gaia astrometry, NEOWISE variability vs matched field stars, FIRST/NVSS/VLASS/LoTSS/RACS radio, SIMBAD/NED/debris-disk catalogues), with controls run first (known debris disks, a hot DOG, plain stars, YSOs), every post-freeze amendment disclosed with before/after verdicts, and two blind referee rounds. Verdicts are natural explanation SECURE / LIKELY / UNEXPLAINED by contamination; UNEXPLAINED is the verdict 5 of 6 known debris disks receive and is not a claim of anything artificial.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["infrared excess", "WISE", "debris disks", "technosignatures", "pre-registration", "Legacy Surveys"],
+  "notes": "Frozen criteria: CRITERIA_FROZEN.md (sha256 in FREEZE.txt). Amendments: AMENDMENTS.md. Referee reports: REFEREE_REPORT_r1.md, REFEREE_REPORT_r2.md."
+}
