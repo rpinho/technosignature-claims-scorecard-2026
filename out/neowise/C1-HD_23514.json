@@ -1,0 +1,22 @@
+{
+ "target": "C1-HD_23514",
+ "n_controls": 0,
+ "w1": {
+  "ptp": 0.0964391827583313,
+  "n_visits": 20,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": 0.12299170345067978,
+  "n_visits": 20,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "target": "C1-ID8",
+ "n_controls": 0,
+ "w1": {
+  "ptp": 0.16727077960968018,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": 0.38916170597076416,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ }
+}

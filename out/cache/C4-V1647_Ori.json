@@ -1,0 +1,142 @@
+{
+ "target": "C4-V1647_Ori",
+ "allwise_all": [
+  {
+   "designation": "J054613.13-000604.8",
+   "ra": 86.5547351,
+   "dec": -0.1013475,
+   "sigra": 0.0249,
+   "sigdec": 0.0221,
+   "w1mpro": 6.2729997634887695,
+   "w1sigmpro": 0.09000000357627869,
+   "w2mpro": 4.9039998054504395,
+   "w2sigmpro": 0.07900000363588333,
+   "w3mpro": 1.8220000267028809,
+   "w3sigmpro": 0.014999999664723873,
+   "w3snr": 71.3,
+   "w4mpro": -0.47200000286102295,
+   "w4sigmpro": 0.014000000432133675,
+   "w4snr": 79.5,
+   "cc_flags": "dhhH",
+   "ext_flg": 0,
+   "ph_qual": "AAAA",
+   "nb": 1,
+   "na": 0,
+   "sep": 0.049161260213395855
+  }
+ ],
+ "ir": {
+  "designation": "J054613.13-000604.8",
+  "ra": 86.5547351,
+  "dec": -0.1013475,
+  "sigra": 0.0249,
+  "sigdec": 0.0221,
+  "w1mpro": 6.2729997634887695,
+  "w1sigmpro": 0.09000000357627869,
+  "w2mpro": 4.9039998054504395,
+  "w2sigmpro": 0.07900000363588333,
+  "w3mpro": 1.8220000267028809,
+  "w3sigmpro": 0.014999999664723873,
+  "w3snr": 71.3,
+  "w4mpro": -0.47200000286102295,
+  "w4sigmpro": 0.014000000432133675,
+  "w4snr": 79.5,
+  "cc_flags": "dhhH",
+  "ext_flg": 0,
+  "ph_qual": "AAAA",
+  "nb": 1,
+  "na": 0,
+  "sep": 0.049161260213395855
+ },
+ "tmass": {
+  "k_m": 10.265000343322754,
+  "k_msigcom": 0.024000000208616257,
+  "ph_qual": "AAA",
+  "sep": 0.07247683901394776
+ },
+ "B0": {
+  "base": "Ks",
+  "phot_w3": 9.614590212554948,
+  "phot_w4": 9.464000785827636,
+  "chi_w3": 72.32685526790284,
+  "ratio_w3": 1309.2906737166977,
+  "chi_w4": 77.54435096381397,
+  "ratio_w4": 9427.581933552976,
+  "reproduced": true,
+  "excess_bands": [
+   "w3",
+   "w4"
+  ]
+ },
+ "B1": {
+  "cc_w3": "h",
+  "cc_w4": "H",
+  "ext_flg": 0,
+  "nb": 1,
+  "ph_qual": "AAAA",
+  "Q": true,
+  "artefact_in_excess_bands": false
+ },
+ "B2": {
+  "status": "N/A (outside Legacy footprint)"
+ },
+ "B3": {
+  "W1-W2": 1.36899995803833,
+  "AGN_Stern12": true,
+  "hotDOG_E12": false,
+  "W1_brighter_than_17.4": true,
+  "C": true
+ },
+ "B4": {
+  "offset_as": 0.049161260213395855,
+  "offset_sig": 0.4916126021339586,
+  "O": false,
+  "ruwe": 1.0985424518585205,
+  "R": false,
+  "ipd_multi": 1.0,
+  "R2": false
+ },
+ "B6": {
+  "FIRST": {
+   "n": 0,
+   "hits": []
+  },
+  "NVSS": {
+   "n": 0,
+   "hits": []
+  },
+  "VLASS": {
+   "n": 0,
+   "hits": []
+  },
+  "LoTSS-DR2": {
+   "n": 0,
+   "hits": []
+  },
+  "RACS-low": {
+   "n": 0,
+   "hits": []
+  }
+ },
+ "B7": {
+  "simbad": [
+   [
+    "V* V1647 Ori",
+    "Or*",
+    0.0
+   ]
+  ],
+  "ned": [
+   [
+    "V1647 Ori",
+    "V*",
+    null,
+    0.06
+   ]
+  ],
+  "CottenSong2016": 0,
+  "MartonWISE_YSO": 1,
+  "SPICY": 0,
+  "VSX": 1
+ }
+}

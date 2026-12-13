@@ -1,0 +1,14 @@
+C3-01 21 B0 {'base': 'Ks', 'phot_w3': 11.11, 'phot_w4': 11.02, 'chi_w3': -0.04, 'ratio_w3': 1.0, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-02 62 B0 {'base': 'Ks', 'phot_w3': 12.04, 'phot_w4': 11.9, 'chi_w3': 0.75, 'ratio_w3': 1.24, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-03 60 B0 {'base': 'Ks', 'phot_w3': 11.41, 'phot_w4': 11.25, 'chi_w3': 0.58, 'ratio_w3': 1.07, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-04 36 B0 {'base': 'Ks', 'phot_w3': 11.33, 'phot_w4': 11.12, 'chi_w3': 0.78, 'ratio_w3': 1.1, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-05 19 B0 {'base': 'Ks', 'phot_w3': 10.92, 'phot_w4': 10.83, 'chi_w3': 0.5, 'ratio_w3': 1.05, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-06 20 B0 {'base': 'Ks', 'phot_w3': 12.01, 'phot_w4': 11.83, 'chi_w3': 0.9, 'ratio_w3': 1.15, 'chi_w4': 1.92, 'ratio_w4': 9.02, 'reproduced': False, 'excess_bands': []}
+C3-07 63 B0 {'base': 'Ks', 'phot_w3': 11.93, 'phot_w4': 11.73, 'chi_w3': 0.21, 'ratio_w3': 1.05, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-08 18 B0 {'base': 'Ks', 'phot_w3': 11.97, 'phot_w4': 11.79, 'chi_w3': 1.45, 'ratio_w3': 1.44, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-09 31 B0 {'base': 'Ks', 'phot_w3': 11.79, 'phot_w4': 11.62, 'chi_w3': 1.48, 'ratio_w3': 1.32, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-10 66 B0 {'base': 'Ks', 'phot_w3': 11.49, 'phot_w4': 11.31, 'chi_w3': 0.07, 'ratio_w3': 1.01, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-11 34 B0 {'base': 'Ks', 'phot_w3': 11.39, 'phot_w4': 11.28, 'chi_w3': -0.8, 'ratio_w3': 0.87, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-12 20 B0 {'base': 'Ks', 'phot_w3': 11.11, 'phot_w4': 11.01, 'chi_w3': 0.28, 'ratio_w3': 1.04, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-13 44 B0 {'base': 'Ks', 'phot_w3': 12.08, 'phot_w4': 11.86, 'chi_w3': 0.27, 'ratio_w3': 1.06, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}
+C3-14 38 B0 {'base': 'Ks', 'phot_w3': 11.4, 'phot_w4': 11.27, 'chi_w3': -0.04, 'ratio_w3': 1.0, 'chi_w4': None, 'reproduced': False, 'excess_bands': []}

@@ -1,0 +1,22 @@
+{
+ "target": "C1-V488_Per",
+ "n_controls": 0,
+ "w1": {
+  "ptp": 1.2485787868499756,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": 1.264249563217163,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "target": "C2-W1814+3412",
+ "n_controls": 30,
+ "w1": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 5,
+  "controls_median": 0.34448927640914917,
+  "threshold": 0.8131225109100342,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 5,
+  "controls_median": 0.4219362735748291,
+  "threshold": 0.6270774602890015,
+  "percentile": null,
+  "variable": null
+ }
+}

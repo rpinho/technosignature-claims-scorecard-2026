@@ -1,0 +1,22 @@
+{
+ "target": "C4-V1647_Ori",
+ "n_controls": 0,
+ "w1": {
+  "ptp": 8.961088180541992,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": 6.383475303649902,
+  "n_visits": 21,
+  "controls_n": 0,
+  "controls_median": null,
+  "threshold": null,
+  "percentile": null,
+  "variable": null
+ }
+}

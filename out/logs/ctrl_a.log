@@ -1,0 +1,8 @@
+C1-BD+20_307 14 B0 {'base': 'Ks', 'phot_w3': 7.59, 'phot_w4': 7.53, 'chi_w3': 73.63, 'ratio_w3': 25.33, 'chi_w4': 59.37, 'ratio_w4': 67.6, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C1-HD_23514 13 B0 {'base': 'Ks', 'phot_w3': 8.15, 'phot_w4': 8.09, 'chi_w3': 55.7, 'ratio_w3': 7.2, 'chi_w4': 28.04, 'ratio_w4': 15.19, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C1-TYC_8241-2652-1 66 B0 {'base': 'Ks', 'phot_w3': 8.53, 'phot_w4': 8.46, 'chi_w3': 2.16, 'ratio_w3': 1.12, 'chi_w4': 7.91, 'ratio_w4': 2.75, 'reproduced': True, 'excess_bands': ['w4']}
+C1-ID8 59 B0 {'base': 'Ks', 'phot_w3': 11.33, 'phot_w4': 11.28, 'chi_w3': 50.48, 'ratio_w3': 17.09, 'chi_w4': 8.63, 'ratio_w4': 33.67, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C1-HD_15407A 19 B0 {'base': 'Ks', 'phot_w3': 5.84, 'phot_w4': 5.77, 'chi_w3': 45.49, 'ratio_w3': 4.76, 'chi_w4': 39.57, 'ratio_w4': 9.78, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C1-V488_Per 17 B0 {'base': 'Ks', 'phot_w3': 10.27, 'phot_w4': 10.2, 'chi_w3': 59.29, 'ratio_w3': 17.67, 'chi_w4': 30.73, 'ratio_w4': 106.47, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C4-V1647_Ori 19 B0 {'base': 'Ks', 'phot_w3': 9.61, 'phot_w4': 9.46, 'chi_w3': 72.33, 'ratio_w3': 1309.29, 'chi_w4': 77.54, 'ratio_w4': 9427.58, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+C2-W1814+3412 9 B0 {'reproduced': None, 'note': 'N/A galaxy'}
