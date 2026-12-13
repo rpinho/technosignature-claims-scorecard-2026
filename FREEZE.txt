@@ -1,0 +1,5 @@
+frozen_utc=2026-12-13T00:42:50Z
+76256abe4bb44b3306ffe3a385d7515b39338d7b6ec739c5a15e98fd936b0ef3  CRITERIA_FROZEN.md
+a95e0694c1c130af3071968ba6fa6478b108ae479fe44291237f5f9adda44f21  claims/claims_frozen.csv
+skydex_clone_head=0648f9b68da5f46127c3eaf34c29eaaf970321e0
+elg_discoveries_head=e7979cab7d6e7055d04fdad2d736f58349cc0229
