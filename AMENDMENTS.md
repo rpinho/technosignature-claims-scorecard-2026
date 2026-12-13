@@ -44,3 +44,31 @@ Each entry is dated and says whether it was made before any claim result was ins
   excess larger. Not dereddening is therefore conservative against finding excess.
 - B0 for the d > 200 pc targets is recomputed from cached photometry (`scripts/04b_b0_dered.py`). The raw B0
   is kept as `B0_raw`.
+
+## D5 (2026-12-13): a claim with no Gaia star (chief-J1258)
+- WISE J125822.90+272519.4 has no Gaia DR3 source within 2". The freeze did not cover that case, and the
+  code stopped with an error.
+- Rule now: B0 is N/A, because there is no photosphere model. B2 is N/A, because there is no star to match.
+  B1, B3, B4 (offset not computable), B6 and B7 decide.
+- K-GAL **stays active**, unlike the galaxy rule, because the claim does not say the object is a galaxy.
+- Fixed after this target's error, before its verdict was computed.
+
+## D6 (2026-12-13, after the first verdict table): when B2 is valid
+- B2 is now N/A when the star's Tractor source has no WISE forced photometry (flux and S/N exactly 0;
+  Hephaistos-C's brick).
+- B2 is also N/A when a second Tractor model with |W3 S/N| > 3 sits within 0.5" of the star (chief-2: two PSF
+  models at 0.0", W4 fluxes of +/−1.4e5 nmgy).
+- The first table had counted these as "B2 ran, nothing fired". No verdict changes, because no B2 flag had fired
+  for either. Both now list B2 as N/A.
+
+## D7 (2026-12-13, AFTER seeing Hephaistos-A's first verdict; disclosed as post-outcome): radio test at the survey epoch
+- **Bug.** Radio separations from the star used its position at epoch 2000, while the IR source position is at
+  AllWISE epoch 2010.6. For Hephaistos-A (PM 89 mas/yr), the "radio closer to the IR source than to the star"
+  result (4.06" vs 4.88") came entirely from that epoch mismatch. The difference was also far below RACS
+  positional errors.
+- **New rule.** The star is placed at each survey's epoch: FIRST 1997, NVSS 1995, VLASS 2019, LoTSS 2016,
+  RACS 2019.5. Survey 1σ position errors are taken as FIRST 1", NVSS 5", VLASS 1", LoTSS 1", RACS 2.5".
+  RAD-SECURE now requires the radio source to be more than 3σ from the star **and** within 2σ of the IR source or
+  of a non-PSF Legacy source. Otherwise any radio hit is the soft flag RAD.
+- **Before/after.** Hephaistos-A goes from natural explanation SECURE (RAD-SECURE, RACS) to natural explanation
+  LIKELY (RAD, RACS). No other verdict changes. Old table: `out/scorecard_v0_before_D6D7.csv`.

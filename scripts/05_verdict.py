@@ -15,6 +15,14 @@ NED_GAL_STRICT = {'G', 'QSO', 'GPair', 'GTrpl', 'GGroup', 'GClstr', 'QGroup', 'Q
 T = pd.read_csv(f'{ROOT}/out/targets.csv', dtype={'gaia_dr3_id': str}).set_index('target')
 LIT = json.load(open(f'{ROOT}/claims/literature_vlbi.json')) if os.path.exists(f'{ROOT}/claims/literature_vlbi.json') else {}
 
+RADIO_EP = {'FIRST': (1997.0, 1.0), 'NVSS': (1995.0, 5.0), 'VLASS': (2019.0, 1.0), 'LoTSS-DR2': (2016.0, 1.0), 'RACS-low': (2019.5, 2.5)}   # D7: epoch, 1-sigma position error (")
+
+def star_at(t, ep):
+    if not np.isfinite(t.get('ra_gaia', np.nan)) or not np.isfinite(t.pmra):
+        return float(t.ra), float(t.dec)
+    dt = ep - 2016.0
+    return float(t.ra) + t.pmra * dt / 3.6e6 / math.cos(math.radians(float(t.dec))), float(t.dec) + t.pmdec * dt / 3.6e6
+
 def sep(a, b, c, d):
     return SkyCoord(a * u.deg, b * u.deg).separation(SkyCoord(c * u.deg, d * u.deg)).arcsec
 
@@ -35,7 +43,8 @@ def verdict(name, R, N):
     if not ir:
         return dict(verdict='NO EXCESS (no AllWISE source within 3")', deciding='B0')
     excess_bands = []
-    if not galaxy:
+    nostar = (not galaxy) and isinstance(B0, dict) and 'no Gaia' in str(B0.get('note'))
+    if not galaxy and not nostar:
         if not isinstance(B0, dict) or B0.get('reproduced') is None:
             return dict(verdict='NOT RUN (B0 incomplete)', deciding=str(B0)[:80])
         if not B0['reproduced']:
@@ -44,7 +53,16 @@ def verdict(name, R, N):
     B1, B2, B3, B4, B6, B7 = (R.get(k) or {} for k in ['B1', 'B2', 'B3', 'B4', 'B6', 'B7'])
     # --- SECURE tests ---
     # (a) B2-SECURE-BLEND
+    b2_bad = None
     if B2.get('status') == 'OK' and B2.get('star'):
+        st = B2['star']
+        if (st.get('err_w3') is None) or (st.get('flux_w3') == 0.0 and st.get('snr_w3') == 0.0):
+            b2_bad = 'N/A (no Tractor WISE forced photometry in this brick) [D6]'
+        elif any(e != st and e['sep'] < 0.5 and abs(e.get('snr_w3') or 0) > 3 for e in B2['sources']):
+            b2_bad = 'N/A (duplicate Tractor model at the star position) [D6]'
+    if b2_bad:
+        na.append('B2:' + b2_bad)
+    if B2.get('status') == 'OK' and B2.get('star') and not b2_bad:
         for b in excess_bands:
             x = B2.get(b)
             if x and abs(x['star_chi']) < 3 and x['others_3sig']:
@@ -54,8 +72,9 @@ def verdict(name, R, N):
             soft.append(f'B2-SOFT(f_star={min(fs):.2f})')
         if B2.get('nonpsf_r23_6p5'):
             soft.append(f'B2-SOFT(non-PSF r<23 within 6.5": {B2["nonpsf_r23_6p5"][:2]})')
-    elif not galaxy:
+    elif not galaxy and not b2_bad:
         na.append('B2:' + str(B2.get('status')))
+    if nostar: na.append('B0: no Gaia star (D5)')
     # Tractor non-PSF positions for (b)/(d)
     nonpsf = []
     D = tractor_sources(B2) if B2.get('status') == 'OK' else None
@@ -73,9 +92,13 @@ def verdict(name, R, N):
             radio_hits.append((lab, h))
     rad_secure = []
     for lab, h in radio_hits:
-        near_np = [s for s in (sep(h['ra'], h['dec'], a, b) for a, b, _ in nonpsf) if s < h['sep_star']]
-        if (h['sep_ir'] is not None and h['sep_ir'] + 0.5 < h['sep_star'] and h['sep_star'] > 1.0) or near_np:
-            rad_secure.append(lab)
+        ep, sig = RADIO_EP[lab]
+        sra, sde = star_at(t, ep)
+        s_star = sep(sra, sde, h['ra'], h['dec'])
+        s_ir = h['sep_ir']
+        near_np = [x for x in (sep(h['ra'], h['dec'], a, b) for a, b, _ in nonpsf) if x < 2 * sig]
+        if s_star > 3 * sig and ((s_ir is not None and s_ir < 2 * sig) or near_np):
+            rad_secure.append(f'{lab}(star {s_star:.1f}" > 3x{sig}", IR {s_ir if s_ir is None else round(s_ir,1)}")')
     if name in LIT:
         rad_secure.append('literature VLBI: ' + LIT[name])
     if rad_secure:
@@ -134,8 +157,8 @@ def verdict(name, R, N):
         v = 'UNEXPLAINED by contamination'
     return dict(verdict=v, deciding='; '.join(tests) if tests else '; '.join(soft), soft='; '.join(soft), info='; '.join(info),
                 na='; '.join(na), excess_bands=','.join(excess_bands),
-                chi_w3=None if galaxy else round(B0.get('chi_w3') or 0, 1), chi_w4=None if galaxy else (round(B0['chi_w4'], 1) if B0.get('chi_w4') is not None else None),
-                ratio_w3=None if galaxy else round(B0.get('ratio_w3') or 0, 2))
+                chi_w3=None if (galaxy or nostar) else round(B0.get('chi_w3') or 0, 1), chi_w4=None if (galaxy or nostar) else (round(B0['chi_w4'], 1) if B0.get('chi_w4') is not None else None),
+                ratio_w3=None if (galaxy or nostar) else round(B0.get('ratio_w3') or 0, 2))
 
 rows = []
 for p in sorted(glob.glob(f'{ROOT}/out/cache/*.json')):
