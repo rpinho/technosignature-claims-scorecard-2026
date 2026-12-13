@@ -3,7 +3,7 @@ C1-BD+20_307,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 p
 C1-HD_15407A,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=None ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",45.5,39.6,4.76
 C1-HD_23514,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=0.123 ctrl_med=0.033 thr=0.039 n_ctrl=4 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",55.7,28.0,7.2
 C1-ID8,C1,,natural explanation SECURE,"K-YSO([['2MASS J08090250-4858172', 'Y*O', 0.0]])","B1-Q(cc=00,ext=1,nb=1,ph=AAAB)",B5 W2 ptp=0.389 ctrl_med=0.033 thr=0.046 n_ctrl=30 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",50.5,8.6,17.21
-C1-TYC_8241-2652-1,C1,,natural explanation SECURE,"K-YSO([['ASAS J120900-5120.8', 'Y*?', 0.0]])",,K-DISK(Cotten&Song2016); B5 W2 ptp=0.081 ctrl_med=0.05 thr=0.066 n_ctrl=6 variable=True,B2:N/A (outside Legacy footprint),w4,2.2,7.9,1.12
+C1-TYC_8241-2652-1,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=0.081 ctrl_med=0.05 thr=0.066 n_ctrl=6 variable=True,B2:N/A (outside Legacy footprint),w4,2.2,7.9,1.12
 C1-V488_Per,C1,,UNEXPLAINED by contamination,,,B5 W2 ptp=1.264 ctrl_med=0.024 thr=0.039 n_ctrl=13 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",59.3,30.7,17.67
 C2-W1814+3412,C2,,natural explanation SECURE,"GAL-AGN(radio ['NVSS', 'LoTSS-DR2'], colours, SIMBAD [['WISEA J181417.29+341224.8', 'QSO', 0.17]])","RAD(['NVSS', 'LoTSS-DR2']); B3-C(AGN=False,hotDOG=True,W1-W2=1.25)",B5 W2 ptp=None ctrl_med=0.422 thr=0.627 n_ctrl=5 variable=None,,,,,
 C3-01,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=-0.0 chi_w4=nan,,,,,,,

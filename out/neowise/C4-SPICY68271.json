@@ -1,0 +1,22 @@
+{
+ "target": "C4-SPICY68271",
+ "n_controls": 30,
+ "w1": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 30,
+  "controls_median": 0.09477771446108818,
+  "threshold": 0.15444308519363403,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 30,
+  "controls_median": 0.08819353580474854,
+  "threshold": 0.1452741026878357,
+  "percentile": null,
+  "variable": null
+ }
+}

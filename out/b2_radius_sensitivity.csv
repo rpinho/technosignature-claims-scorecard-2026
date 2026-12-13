@@ -1,0 +1,46 @@
+target,role,star_chi_w3,allwise_excess_nmgy,a_12,b_12,a_15,b_15,a_20,b_20,max_20,a_25,b_25,max_25,max_12,max_15
+ELG-1,claim,38.17,643.2,False,False,False,False,False,False,"19.5"" W3=177 S/N=10.7",False,False,"19.5"" W3=177 S/N=10.7",,
+ELG-4,claim,35.91,1621.4,False,False,False,False,False,False,,False,False,"20.9"" W3=282 S/N=11.7",,
+ELG-5,claim,-9.24,380.6,False,False,False,False,False,False,"1.6"" W3=524 S/N=25.5",False,False,"1.6"" W3=524 S/N=25.5","1.6"" W3=524 S/N=25.5","1.6"" W3=524 S/N=25.5"
+Hestia-1,claim,43.51,1844.1,False,False,False,False,False,False,"5.4"" W3=1480 S/N=46.8",False,False,"5.4"" W3=1480 S/N=46.8","5.4"" W3=1480 S/N=46.8","5.4"" W3=1480 S/N=46.8"
+Hestia-2,claim,82.77,2444.9,False,False,False,False,False,False,"19.9"" W3=85 S/N=3.3",False,False,"23.3"" W3=91 S/N=3.5",,
+Hephaistos-A,claim,26.53,659.1,False,False,False,False,False,False,,False,False,"21.5"" W3=138 S/N=5.3",,
+Hephaistos-B,claim,15.2,270.1,False,False,False,False,False,False,"6.8"" W3=205 S/N=13.8",False,False,"6.8"" W3=205 S/N=13.8","6.8"" W3=205 S/N=13.8","6.8"" W3=205 S/N=13.8"
+Hephaistos-C,claim,-0.0,246.0,False,False,False,False,False,False,,False,False,,,
+Hephaistos-D,claim,10.28,435.7,False,False,False,False,False,False,"3.0"" W3=212 S/N=5.0",False,False,"3.0"" W3=212 S/N=5.0","3.0"" W3=212 S/N=5.0","3.0"" W3=212 S/N=5.0"
+Hephaistos-E,claim,11.5,333.6,False,False,False,False,False,False,"10.6"" W3=108 S/N=3.5",False,False,"10.6"" W3=108 S/N=3.5","10.6"" W3=108 S/N=3.5","10.6"" W3=108 S/N=3.5"
+Hephaistos-F,claim,0.46,96.3,True,True,True,True,True,True,"8.1"" W3=426 S/N=14.0",True,True,"8.1"" W3=426 S/N=14.0","8.1"" W3=426 S/N=14.0","8.1"" W3=426 S/N=14.0"
+Hephaistos-G,claim,-1.5,143.0,True,True,True,True,True,True,"6.2"" W3=377 S/N=10.7",True,True,"6.2"" W3=377 S/N=10.7","6.2"" W3=377 S/N=10.7","6.2"" W3=377 S/N=10.7"
+Hephaistos-H,claim,1.75,80.6,True,True,True,True,True,True,"10.4"" W3=508 S/N=12.3",True,True,"10.4"" W3=508 S/N=12.3","10.4"" W3=508 S/N=12.3","10.4"" W3=508 S/N=12.3"
+Hephaistos-I,claim,1.57,55.4,False,False,False,False,False,False,,False,False,,,
+Hephaistos-J,claim,1.12,54.7,False,False,False,False,False,False,,False,False,,,
+Lehmann-1376763865657488512,claim,18.39,396.4,False,False,False,False,False,False,"12.1"" W3=74 S/N=4.2",False,False,"12.1"" W3=74 S/N=4.2",,"12.1"" W3=74 S/N=4.2"
+chief-1,claim,3.31,869.6,False,False,False,False,False,False,"15.4"" W3=5420 S/N=76.0",False,False,"15.4"" W3=5420 S/N=76.0","4.7"" W3=318 S/N=10.1","13.0"" W3=1899 S/N=36.4"
+chief-2,claim,218.41,287.9,False,False,False,False,False,False,"6.5"" W3=152 S/N=5.8",False,False,"6.5"" W3=152 S/N=5.8","6.5"" W3=152 S/N=5.8","6.5"" W3=152 S/N=5.8"
+chief-3,claim,-2.16,342.7,False,False,True,True,True,True,"15.0"" W3=3543 S/N=104.9",True,True,"15.0"" W3=3543 S/N=104.9",,"15.0"" W3=3543 S/N=104.9"
+chief-4,claim,2.48,334.7,True,True,True,True,True,True,"9.1"" W3=1918 S/N=21.5",True,True,"9.1"" W3=1918 S/N=21.5","9.1"" W3=1918 S/N=21.5","9.1"" W3=1918 S/N=21.5"
+N-1768914166695591296,claim,82.34,3937.1,False,False,False,False,False,False,"18.8"" W3=102 S/N=3.2",False,False,"21.2"" W3=208 S/N=6.8",,
+N-6308812594204740352,claim,95.81,3345.6,False,False,False,False,False,False,"11.6"" W3=188 S/N=6.8",False,False,"11.6"" W3=188 S/N=6.8","11.6"" W3=188 S/N=6.8","11.6"" W3=188 S/N=6.8"
+N-TYC1924-1119-1,claim,64.47,3563.7,False,False,False,False,False,False,"5.7"" W3=243 S/N=5.3",False,False,"5.7"" W3=243 S/N=5.3","5.7"" W3=243 S/N=5.3","5.7"" W3=243 S/N=5.3"
+N-4404112795931977984,claim,149.0,9032.6,False,False,False,False,False,False,"13.6"" W3=292 S/N=7.8",False,False,"13.6"" W3=292 S/N=7.8","10.1"" W3=276 S/N=7.4","13.6"" W3=292 S/N=7.8"
+C1-BD+20_307,C1,507.32,190065.9,False,False,False,False,False,False,"10.7"" W3=5535 S/N=205.6",False,False,"10.7"" W3=5535 S/N=205.6","10.7"" W3=5535 S/N=205.6","10.7"" W3=5535 S/N=205.6"
+C3-01,C3,-2.96,-1.5,True,False,True,False,True,False,"1.2"" W3=97 S/N=3.9",True,False,"1.2"" W3=97 S/N=3.9","1.2"" W3=97 S/N=3.9","1.2"" W3=97 S/N=3.9"
+C3-02,C3,1.8,31.3,False,False,False,False,False,False,,False,False,,,
+C3-03,C3,-0.4,17.1,False,False,True,True,True,True,"14.0"" W3=99 S/N=3.8",True,True,"14.0"" W3=99 S/N=3.8",,"14.0"" W3=99 S/N=3.8"
+C3-04,C3,0.95,24.6,False,False,False,False,False,False,,False,False,,,
+C3-05,C3,1.38,18.7,False,False,False,False,False,False,,False,False,,,
+C3-06,C3,0.71,20.3,False,False,False,False,False,False,,False,False,,,
+C3-07,C3,0.17,7.3,False,False,False,False,True,True,"15.4"" W3=155 S/N=5.5",True,True,"22.1"" W3=351 S/N=12.8",,
+C3-08,C3,0.66,61.2,True,True,True,True,True,True,"9.9"" W3=166 S/N=4.0",True,True,"9.9"" W3=166 S/N=4.0","9.9"" W3=166 S/N=4.0","9.9"" W3=166 S/N=4.0"
+C3-09,C3,1.13,52.9,True,True,True,True,True,True,"5.9"" W3=83 S/N=3.1",True,True,"23.2"" W3=92 S/N=3.4","5.9"" W3=83 S/N=3.1","5.9"" W3=83 S/N=3.1"
+C3-10,C3,1.4,2.9,False,False,False,False,False,False,,False,False,,,
+C3-11,C3,-2.11,-30.7,False,False,True,False,True,False,"17.8"" W3=352 S/N=10.7",True,False,"17.8"" W3=352 S/N=10.7",,"14.9"" W3=113 S/N=3.5"
+C3-12,C3,0.29,10.9,False,False,False,False,False,False,,True,True,"20.3"" W3=98 S/N=3.5",,
+C3-13,C3,-1.43,7.8,True,True,True,True,True,True,"2.4"" W3=82 S/N=3.7",True,True,"2.4"" W3=82 S/N=3.7","2.4"" W3=82 S/N=3.7","2.4"" W3=82 S/N=3.7"
+C3-14,C3,2.12,-0.8,True,False,True,False,True,False,"10.5"" W3=150 S/N=10.7",True,False,"10.5"" W3=150 S/N=10.7","10.5"" W3=150 S/N=10.7","10.5"" W3=150 S/N=10.7"
+C3-15,C3,0.1,14.0,False,False,False,False,False,False,,True,True,"20.8"" W3=93 S/N=3.2",,
+C3-16,C3,1.25,16.8,False,False,False,False,False,False,,False,False,,,
+C3-17,C3,-0.63,-71.2,False,False,False,False,True,False,"16.6"" W3=173 S/N=5.1",True,False,"16.6"" W3=173 S/N=5.1",,
+C3-18,C3,1.56,-5.3,False,False,False,False,False,False,,True,False,"24.2"" W3=58 S/N=4.0",,
+C3-19,C3,-0.83,-5.5,False,False,True,False,True,False,"13.9"" W3=250 S/N=10.8",True,False,"13.9"" W3=250 S/N=10.8",,"13.9"" W3=250 S/N=10.8"
+C3-20,C3,1.63,69.0,True,True,True,True,True,True,"16.8"" W3=163 S/N=5.2",True,True,"16.8"" W3=163 S/N=5.2","6.6"" W3=122 S/N=3.9","14.7"" W3=139 S/N=4.3"

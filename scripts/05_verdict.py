@@ -9,7 +9,7 @@ from astropy.io import fits
 ROOT = os.environ.get('TS_ROOT', '.')
 GAL_OTYPES = {'G', 'GiC', 'GiG', 'GiP', 'AGN', 'QSO', 'Sy1', 'Sy2', 'SyG', 'BLL', 'Bla', 'LIN', 'rG', 'EmG', 'SBG', 'IG',
               'PaG', 'BiC', 'ClG', 'GrG', 'CGG', 'LSB', 'H2G', 'bCG', 'AG?', 'Q?', 'G?', 'Gr?', 'Bz?', 'BL?', 'SFG', 'BClG'}
-YSO_OTYPES = {'Y*O', 'Y*?', 'TT*', 'TT?', 'Or*', 'Ae*', 'Ae?', 'FU*', 'YSO', 'pr*', 'pA*', 'Be*'}   # Y*? kept as YSO candidate
+YSO_OTYPES = {'Y*O', 'YSO', 'Or*', 'TT*'}   # D8: frozen text 'YSO, Orion variable or T Tauri' (was a wider set incl. Y*?, Be*)
 NED_GAL = {'G', 'QSO', 'GPair', 'GTrpl', 'GGroup', 'GClstr', 'QGroup', 'Q_Lens', 'G_Lens', 'RadioS', 'IrS', 'UvS', 'XrayS'}
 NED_GAL_STRICT = {'G', 'QSO', 'GPair', 'GTrpl', 'GGroup', 'GClstr', 'QGroup', 'Q_Lens', 'G_Lens'}
 T = pd.read_csv(f'{ROOT}/out/targets.csv', dtype={'gaia_dr3_id': str}).set_index('target')
