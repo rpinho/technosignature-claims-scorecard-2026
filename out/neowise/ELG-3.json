@@ -1,0 +1,22 @@
+{
+ "target": "ELG-3",
+ "n_controls": 30,
+ "w1": {
+  "ptp": 0.042742908000946045,
+  "n_visits": 21,
+  "controls_n": 29,
+  "controls_median": 0.04588663578033447,
+  "threshold": 0.05917155742645264,
+  "percentile": 31.03448275862069,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.08346933126449585,
+  "n_visits": 21,
+  "controls_n": 29,
+  "controls_median": 0.08807390928268433,
+  "threshold": 0.14678287506103516,
+  "percentile": 41.37931034482759,
+  "variable": false
+ }
+}

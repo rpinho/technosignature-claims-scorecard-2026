@@ -1,0 +1,22 @@
+{
+ "target": "chief-J1258",
+ "n_controls": 30,
+ "w1": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 26,
+  "controls_median": 0.312740221619606,
+  "threshold": 0.5468866229057312,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 26,
+  "controls_median": 0.4773412197828293,
+  "threshold": 0.7486518025398254,
+  "percentile": null,
+  "variable": null
+ }
+}

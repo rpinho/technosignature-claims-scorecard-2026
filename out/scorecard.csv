@@ -1,10 +1,10 @@
 target,role,tier,verdict,deciding,soft,info,na,excess_bands,chi_w3,chi_w4,ratio_w3
 C1-BD+20_307,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=0.714 ctrl_med=None thr=None n_ctrl=0 variable=None,,"w3,w4",73.6,59.4,25.33
 C1-HD_15407A,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=None ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",45.5,39.6,4.76
-C1-HD_23514,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=0.123 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",55.7,28.0,7.2
-C1-ID8,C1,,natural explanation SECURE,"K-YSO([['2MASS J08090250-4858172', 'Y*O', 0.0]])","B1-Q(cc=00,ext=1,nb=1,ph=AAAB)",B5 W2 ptp=0.389 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",50.5,8.6,17.09
-C1-TYC_8241-2652-1,C1,,natural explanation SECURE,"K-YSO([['ASAS J120900-5120.8', 'Y*?', 0.0]])",,K-DISK(Cotten&Song2016); B5 W2 ptp=0.081 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),w4,2.2,7.9,1.12
-C1-V488_Per,C1,,UNEXPLAINED by contamination,,,B5 W2 ptp=1.264 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",59.3,30.7,17.67
+C1-HD_23514,C1,,UNEXPLAINED by contamination,,,K-DISK(Cotten&Song2016); B5 W2 ptp=0.123 ctrl_med=0.033 thr=0.039 n_ctrl=4 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",55.7,28.0,7.2
+C1-ID8,C1,,natural explanation SECURE,"K-YSO([['2MASS J08090250-4858172', 'Y*O', 0.0]])","B1-Q(cc=00,ext=1,nb=1,ph=AAAB)",B5 W2 ptp=0.389 ctrl_med=0.033 thr=0.046 n_ctrl=30 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",50.5,8.6,17.21
+C1-TYC_8241-2652-1,C1,,natural explanation SECURE,"K-YSO([['ASAS J120900-5120.8', 'Y*?', 0.0]])",,K-DISK(Cotten&Song2016); B5 W2 ptp=0.081 ctrl_med=0.05 thr=0.066 n_ctrl=6 variable=True,B2:N/A (outside Legacy footprint),w4,2.2,7.9,1.12
+C1-V488_Per,C1,,UNEXPLAINED by contamination,,,B5 W2 ptp=1.264 ctrl_med=0.024 thr=0.039 n_ctrl=13 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",59.3,30.7,17.67
 C2-W1814+3412,C2,,natural explanation SECURE,"GAL-AGN(radio ['NVSS', 'LoTSS-DR2'], colours, SIMBAD [['WISEA J181417.29+341224.8', 'QSO', 0.17]])","RAD(['NVSS', 'LoTSS-DR2']); B3-C(AGN=False,hotDOG=True,W1-W2=1.25)",B5 W2 ptp=None ctrl_med=0.422 thr=0.627 n_ctrl=5 variable=None,,,,,
 C3-01,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=-0.0 chi_w4=nan,,,,,,,
 C3-02,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=0.8 chi_w4=nan,,,,,,,
@@ -26,4 +26,36 @@ C3-17,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=-2.0 chi_w4=nan,,,,,,,
 C3-18,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=-0.3 chi_w4=nan,,,,,,,
 C3-19,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=-0.2 chi_w4=nan,,,,,,,
 C3-20,C3,,NO EXCESS (claim not reproduced),B0 chi_w3=1.5 chi_w4=nan,,,,,,,
-C4-V1647_Ori,C4,,natural explanation SECURE,"K-YSO([['V* V1647 Ori', 'Or*', 0.0]])","B1-Q(cc=hH,ext=0,nb=1,ph=AAAA); B3-C(AGN=True,hotDOG=False,W1-W2=1.37)",B5 W2 ptp=6.383 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",72.3,77.5,1309.29
+C4-V1647_Ori,C4,,natural explanation SECURE,"K-YSO([['V* V1647 Ori', 'Or*', 0.0]])","B1-Q(cc=hH,ext=0,nb=1,ph=AAAA); B3-C(AGN=True,hotDOG=False,W1-W2=1.37)",B5 W2 ptp=6.383 ctrl_med=None thr=None n_ctrl=0 variable=None,B2:N/A (outside Legacy footprint),"w3,w4",72.4,77.5,2471.73
+CoRoT-102631100,claim,T,natural explanation LIKELY,"B1-Q(cc=00,ext=0,nb=2,ph=AAAA)","B1-Q(cc=00,ext=0,nb=2,ph=AAAA)",B5 W2 ptp=0.532 ctrl_med=0.075 thr=0.111 n_ctrl=30 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",28.5,19.0,19.22
+ELG-1,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.466 ctrl_med=0.076 thr=0.09 n_ctrl=19 variable=True,,"w3,w4",20.0,5.8,5.41
+ELG-2,claim,T,natural explanation LIKELY,RAD(['LoTSS-DR2']),RAD(['LoTSS-DR2']),B5 W2 ptp=0.255 ctrl_med=0.162 thr=0.291 n_ctrl=30 variable=False,,,,,
+ELG-3,claim,T,natural explanation LIKELY,RAD(['LoTSS-DR2']),RAD(['LoTSS-DR2']),B5 W2 ptp=0.083 ctrl_med=0.088 thr=0.147 n_ctrl=29 variable=False,,,,,
+ELG-4,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.066 ctrl_med=0.053 thr=0.056 n_ctrl=6 variable=True,,"w3,w4",23.3,17.0,2.89
+ELG-5,claim,T,natural explanation LIKELY,"B2-SOFT(f_star=0.00); B2-SOFT(non-PSF r<23 within 6.5"": [['REX', 1.55, 18.01], ['EXP', 2.08, 107.15]])","B2-SOFT(f_star=0.00); B2-SOFT(non-PSF r<23 within 6.5"": [['REX', 1.55, 18.01], ['EXP', 2.08, 107.15]])",B5 W2 ptp=0.038 ctrl_med=0.032 thr=0.044 n_ctrl=12 variable=False,,"w3,w4",10.1,6.4,1.96
+Hephaistos-A,claim,T,natural explanation LIKELY,RAD(['RACS-low']),RAD(['RACS-low']),B5 W2 ptp=0.064 ctrl_med=0.092 thr=0.136 n_ctrl=29 variable=False,,"w3,w4",17.4,16.2,4.77
+Hephaistos-B,claim,T,natural explanation LIKELY,B2-SOFT(f_star=0.46); RAD(['RACS-low']),B2-SOFT(f_star=0.46); RAD(['RACS-low']),B5 W2 ptp=0.229 ctrl_med=0.172 thr=0.25 n_ctrl=30 variable=False,,w3,12.7,3.8,11.49
+Hephaistos-C,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.141 ctrl_med=0.144 thr=0.206 n_ctrl=29 variable=False,B2:N/A (no Tractor WISE forced photometry in this brick) [D6],w3,9.8,5.0,13.82
+Hephaistos-D,claim,T,natural explanation LIKELY,"B2-SOFT(non-PSF r<23 within 6.5"": [['REX', 2.98, 1.3]])","B2-SOFT(non-PSF r<23 within 6.5"": [['REX', 2.98, 1.3]])",B5 W2 ptp=0.149 ctrl_med=0.204 thr=0.322 n_ctrl=30 variable=False,,w3,9.9,4.8,18.62
+Hephaistos-E,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.185 ctrl_med=0.125 thr=0.198 n_ctrl=30 variable=False,,w3,9.3,3.6,9.78
+Hephaistos-F,claim,T,NO EXCESS (claim not reproduced),B0 chi_w3=3.3 chi_w4=4.4,,,,,,,
+Hephaistos-G,claim,T,NO EXCESS (claim not reproduced),B0 chi_w3=3.4 chi_w4=3.4,,,,,,,
+Hephaistos-H,claim,T,NO EXCESS (claim not reproduced),B0 chi_w3=1.7 chi_w4=3.2,,,,,,,
+Hephaistos-I,claim,T,NO EXCESS (claim not reproduced),B0 chi_w3=1.3 chi_w4=3.3,,,,,,,
+Hephaistos-J,claim,T,NO EXCESS (claim not reproduced),B0 chi_w3=0.9 chi_w4=2.8,,,,,,,
+Hestia-1,claim,T,natural explanation LIKELY,"B1-Q(cc=00,ext=0,nb=2,ph=AAAB)","B1-Q(cc=00,ext=0,nb=2,ph=AAAB)",B5 W2 ptp=None ctrl_med=0.035 thr=0.047 n_ctrl=11 variable=None,,w3,23.3,4.4,3.77
+Hestia-2,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.38 ctrl_med=0.041 thr=0.046 n_ctrl=10 variable=True,,"w3,w4",34.9,10.2,7.58
+Lehmann-1376763865657488512,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.08 ctrl_med=0.07 thr=0.084 n_ctrl=8 variable=False,,w3,11.4,4.0,2.15
+N-1768914166695591296,claim,N,natural explanation LIKELY,"B2-SOFT(non-PSF r<23 within 6.5"": [['EXP', 2.77, 34.96]])","B2-SOFT(non-PSF r<23 within 6.5"": [['EXP', 2.77, 34.96]])",B5 W2 ptp=0.33 ctrl_med=0.038 thr=0.038 n_ctrl=1 variable=True,,"w3,w4",38.5,6.5,5.1
+N-2010421002384153472,claim,N,UNEXPLAINED by contamination,,,B5 W2 ptp=3.651 ctrl_med=0.087 thr=0.14 n_ctrl=30 variable=True,B2:N/A (outside Legacy footprint),w4,1.7,9.6,2.52
+N-4404112795931977984,claim,N,UNEXPLAINED by contamination,,,B5 W2 ptp=0.064 ctrl_med=0.049 thr=0.083 n_ctrl=13 variable=False,,"w3,w4",54.7,45.1,9.91
+N-6308812594204740352,claim,N,UNEXPLAINED by contamination,,,B5 W2 ptp=0.157 ctrl_med=0.062 thr=0.073 n_ctrl=13 variable=True,,"w3,w4",40.8,8.0,7.66
+N-CWISEJ061548,claim,N,"NO EXCESS (no AllWISE source within 3"")",B0,,,,,,,
+N-TYC1924-1119-1,claim,N,UNEXPLAINED by contamination,,,B5 W2 ptp=0.05 ctrl_med=0.029 thr=0.041 n_ctrl=12 variable=True,,"w3,w4",34.3,5.3,5.04
+N-WISEJ052821,claim,N,UNEXPLAINED by contamination,,,B5 W2 ptp=0.119 ctrl_med=0.086 thr=0.11 n_ctrl=29 variable=True,B2:N/A (outside Legacy footprint),"w3,w4",18.5,8.4,16.61
+N-WISEJ195159,claim,N,natural explanation LIKELY,"B1-Q(cc=00,ext=1,nb=1,ph=AAAC)","B1-Q(cc=00,ext=1,nb=1,ph=AAAC)",R2(ipd multi-peak); B5 W2 ptp=4.059 ctrl_med=0.038 thr=0.064 n_ctrl=30 variable=True,B2:N/A (outside Legacy footprint),w3,10.5,1.8,2.69
+chief-1,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.054 ctrl_med=0.042 thr=0.066 n_ctrl=17 variable=False,,w3,14.6,4.3,2.51
+chief-2,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.038 ctrl_med=0.042 thr=0.06 n_ctrl=29 variable=False,B2:N/A (duplicate Tractor model at the star position) [D6],w3,7.0,3.1,2.05
+chief-3,claim,T,UNEXPLAINED by contamination,,,B5 W2 ptp=0.087 ctrl_med=0.096 thr=0.132 n_ctrl=30 variable=False,,w3,8.5,3.6,2.41
+chief-4,claim,T,natural explanation SECURE,"B2-SECURE-BLEND(w3: star chi=2.5, others=[['EXP', 9.1, 21.5], ['EXP', 11.3, 3.3]])",B2-SOFT(f_star=0.14),B5 W2 ptp=0.049 ctrl_med=0.052 thr=0.076 n_ctrl=30 variable=False,,w3,5.7,3.0,2.18
+chief-J1258,claim,T,natural explanation LIKELY,"RAD(['LoTSS-DR2']); B3-C(AGN=False,hotDOG=True,W1-W2=1.62)","RAD(['LoTSS-DR2']); B3-C(AGN=False,hotDOG=True,W1-W2=1.62)",B5 W2 ptp=None ctrl_med=0.477 thr=0.749 n_ctrl=26 variable=None,B2:N/A (star not in Tractor); B0: no Gaia star (D5),,,,

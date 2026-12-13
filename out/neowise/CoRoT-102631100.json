@@ -1,0 +1,22 @@
+{
+ "target": "CoRoT-102631100",
+ "n_controls": 30,
+ "w1": {
+  "ptp": 0.27094173431396484,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.03734716773033142,
+  "threshold": 0.10369741916656494,
+  "percentile": 100.0,
+  "variable": true
+ },
+ "w2": {
+  "ptp": 0.5322078466415405,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.07458895444869995,
+  "threshold": 0.11117666959762573,
+  "percentile": 100.0,
+  "variable": true
+ }
+}

@@ -1,22 +1,22 @@
 {
  "target": "C1-TYC_8241-2652-1",
- "n_controls": 0,
+ "n_controls": 6,
  "w1": {
   "ptp": 0.04514962434768677,
   "n_visits": 22,
-  "controls_n": 0,
-  "controls_median": null,
-  "threshold": null,
-  "percentile": null,
-  "variable": null
+  "controls_n": 6,
+  "controls_median": 0.020987683907151222,
+  "threshold": 0.03521949052810669,
+  "percentile": 100.0,
+  "variable": true
  },
  "w2": {
   "ptp": 0.0811968445777893,
   "n_visits": 22,
-  "controls_n": 0,
-  "controls_median": null,
-  "threshold": null,
-  "percentile": null,
-  "variable": null
+  "controls_n": 6,
+  "controls_median": 0.05015505664050579,
+  "threshold": 0.06588393449783325,
+  "percentile": 100.0,
+  "variable": true
  }
 }

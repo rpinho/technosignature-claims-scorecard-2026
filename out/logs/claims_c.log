@@ -1,0 +1,13 @@
+chief-1 24 B0 {'base': 'Ks', 'phot_w3': 10.42, 'phot_w4': 10.27, 'chi_w3': 14.63, 'ratio_w3': 2.51, 'chi_w4': 4.33, 'ratio_w4': 16.77, 'reproduced': True, 'excess_bands': ['w3']}
+chief-2 39 B0 {'base': 'Ks', 'phot_w3': 11.24, 'phot_w4': 11.07, 'chi_w3': 7.01, 'ratio_w3': 2.05, 'chi_w4': 3.07, 'ratio_w4': 10.31, 'reproduced': True, 'excess_bands': ['w3']}
+chief-3 22 B0 {'base': 'Ks', 'phot_w3': 11.36, 'phot_w4': 11.13, 'chi_w3': 8.53, 'ratio_w3': 2.41, 'chi_w4': 3.64, 'ratio_w4': 14.52, 'reproduced': True, 'excess_bands': ['w3']}
+chief-4 54 B0 {'base': 'Ks', 'phot_w3': 11.19, 'phot_w4': 11.01, 'chi_w3': 5.7, 'ratio_w3': 2.18, 'chi_w4': 2.98, 'ratio_w4': 13.91, 'reproduced': True, 'excess_bands': ['w3']}
+chief-J1258 36 B0 None
+N-1768914166695591296 49 B0 {'base': 'Ks', 'phot_w3': 9.87, 'phot_w4': 9.79, 'chi_w3': 38.52, 'ratio_w3': 5.1, 'chi_w4': 6.54, 'ratio_w4': 8.35, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+N-6308812594204740352 40 B0 {'base': 'Ks', 'phot_w3': 10.56, 'phot_w4': 10.5, 'chi_w3': 40.72, 'ratio_w3': 7.57, 'chi_w4': 7.97, 'ratio_w4': 16.73, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+N-TYC1924-1119-1 92 B0 {'base': 'Ks', 'phot_w3': 9.96, 'phot_w4': 9.91, 'chi_w3': 34.26, 'ratio_w3': 5.04, 'chi_w4': 5.34, 'ratio_w4': 9.65, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+N-4404112795931977984 31 B0 {'base': 'Ks', 'phot_w3': 9.81, 'phot_w4': 9.73, 'chi_w3': 54.66, 'ratio_w3': 9.91, 'chi_w4': 45.07, 'ratio_w4': 270.18, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+N-WISEJ195159 59 B0 {'base': 'Ks', 'phot_w3': 10.77, 'phot_w4': 10.6, 'chi_w3': 10.46, 'ratio_w3': 2.69, 'chi_w4': 1.75, 'ratio_w4': 4.41, 'reproduced': True, 'excess_bands': ['w3']}
+N-WISEJ052821 61 B0 {'base': 'Ks', 'phot_w3': 12.92, 'phot_w4': 12.87, 'chi_w3': 18.5, 'ratio_w3': 16.42, 'chi_w4': 8.41, 'ratio_w4': 116.95, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+N-CWISEJ061548 58 B0 NO-IR-SOURCE
+N-2010421002384153472 56 B0 {'base': 'Ks', 'phot_w3': 13.21, 'phot_w4': 13.1, 'chi_w3': 1.71, 'ratio_w3': 2.52, 'chi_w4': 9.56, 'ratio_w4': 205.94, 'reproduced': True, 'excess_bands': ['w4']}

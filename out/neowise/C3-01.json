@@ -1,22 +1,22 @@
 {
  "target": "C3-01",
- "n_controls": 0,
+ "n_controls": 16,
  "w1": {
   "ptp": 0.022951960563659668,
   "n_visits": 21,
-  "controls_n": 0,
-  "controls_median": null,
-  "threshold": null,
-  "percentile": null,
-  "variable": null
+  "controls_n": 16,
+  "controls_median": 0.03430628962814808,
+  "threshold": 0.04559171199798584,
+  "percentile": 0.0,
+  "variable": false
  },
  "w2": {
   "ptp": 0.08751678466796875,
   "n_visits": 21,
-  "controls_n": 0,
-  "controls_median": null,
-  "threshold": null,
-  "percentile": null,
-  "variable": null
+  "controls_n": 16,
+  "controls_median": 0.07189062237739563,
+  "threshold": 0.09791123867034912,
+  "percentile": 87.5,
+  "variable": false
  }
 }

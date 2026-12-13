@@ -1,0 +1,125 @@
+{
+ "target": "ELG-2",
+ "allwise_all": [
+  {
+   "designation": "J141627.18+355511.0",
+   "ra": 214.1132738,
+   "dec": 35.9197497,
+   "sigra": 0.0518,
+   "sigdec": 0.0522,
+   "w1mpro": 14.052000045776367,
+   "w1sigmpro": 0.026000000536441803,
+   "w2mpro": 13.78600025177002,
+   "w2sigmpro": 0.03200000151991844,
+   "w3mpro": 10.935999870300293,
+   "w3sigmpro": 0.09200000017881393,
+   "w3snr": 11.8,
+   "w4mpro": 8.694999694824219,
+   "w4sigmpro": 0.27399998903274536,
+   "w4snr": 4.0,
+   "cc_flags": "0000",
+   "ext_flg": 0,
+   "ph_qual": "AAAB",
+   "nb": 1,
+   "na": 0,
+   "sep": 0.39454955138623954
+  }
+ ],
+ "ir": {
+  "designation": "J141627.18+355511.0",
+  "ra": 214.1132738,
+  "dec": 35.9197497,
+  "sigra": 0.0518,
+  "sigdec": 0.0522,
+  "w1mpro": 14.052000045776367,
+  "w1sigmpro": 0.026000000536441803,
+  "w2mpro": 13.78600025177002,
+  "w2sigmpro": 0.03200000151991844,
+  "w3mpro": 10.935999870300293,
+  "w3sigmpro": 0.09200000017881393,
+  "w3snr": 11.8,
+  "w4mpro": 8.694999694824219,
+  "w4sigmpro": 0.27399998903274536,
+  "w4snr": 4.0,
+  "cc_flags": "0000",
+  "ext_flg": 0,
+  "ph_qual": "AAAB",
+  "nb": 1,
+  "na": 0,
+  "sep": 0.39454955138623954
+ },
+ "tmass": null,
+ "B0": {
+  "reproduced": null,
+  "note": "N/A galaxy"
+ },
+ "B1": {
+  "cc_w3": "0",
+  "cc_w4": "0",
+  "ext_flg": 0,
+  "nb": 1,
+  "ph_qual": "AAAB",
+  "Q": false,
+  "artefact_in_excess_bands": false
+ },
+ "B2": {
+  "status": "N/A galaxy"
+ },
+ "B3": {
+  "W1-W2": 0.26599979400634766,
+  "AGN_Stern12": false,
+  "hotDOG_E12": false,
+  "W1_brighter_than_17.4": true,
+  "C": false
+ },
+ "B6": {
+  "FIRST": {
+   "n": 0,
+   "hits": []
+  },
+  "NVSS": {
+   "n": 0,
+   "hits": []
+  },
+  "VLASS": {
+   "n": 0,
+   "hits": []
+  },
+  "LoTSS-DR2": {
+   "n_30as": 1,
+   "hits": [
+    {
+     "ra": 214.11287,
+     "dec": 35.9204,
+     "sep_star": 3.014717406019685,
+     "sep_ir": 2.6204113633381434
+    }
+   ]
+  },
+  "RACS-low": {
+   "n": 0,
+   "hits": []
+  }
+ },
+ "B7": {
+  "simbad": [
+   [
+    "SDSS J141627.19+355510.7",
+    "G",
+    0.04
+   ]
+  ],
+  "ned": [
+   [
+    "WISEA J141627.18+355511.0",
+    "G",
+    0.067014314,
+    0.39
+   ]
+  ],
+  "CottenSong2016": 0,
+  "MartonWISE_YSO": 0,
+  "SPICY": 0,
+  "VSX": 0
+ }
+}

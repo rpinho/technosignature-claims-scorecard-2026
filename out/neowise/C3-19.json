@@ -1,0 +1,22 @@
+{
+ "target": "C3-19",
+ "n_controls": 30,
+ "w1": {
+  "ptp": 0.03866700455546379,
+  "n_visits": 22,
+  "controls_n": 30,
+  "controls_median": 0.04961978457868099,
+  "threshold": 0.1195397824048996,
+  "percentile": 10.0,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.11093349754810333,
+  "n_visits": 22,
+  "controls_n": 30,
+  "controls_median": 0.11113709583878517,
+  "threshold": 0.21545788645744324,
+  "percentile": 46.666666666666664,
+  "variable": false
+ }
+}

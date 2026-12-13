@@ -1,0 +1,77 @@
+{
+ "target": "N-CWISEJ061548",
+ "allwise_all": [
+  {
+   "designation": "J061548.85+163521.2",
+   "ra": 93.9535643,
+   "dec": 16.589249,
+   "sigra": 0.0506,
+   "sigdec": 0.0515,
+   "w1mpro": 13.213000297546387,
+   "w1sigmpro": 0.026000000536441803,
+   "w2mpro": 12.937000274658203,
+   "w2sigmpro": 0.03099999949336052,
+   "w3mpro": 10.833000183105469,
+   "w3sigmpro": 0.11999999731779099,
+   "w3snr": 9.1,
+   "w4mpro": 7.111999988555908,
+   "w4sigmpro": 0.11699999868869781,
+   "w4snr": 9.3,
+   "cc_flags": "0h00",
+   "ext_flg": 1,
+   "ph_qual": "AABB",
+   "nb": 1,
+   "na": 0,
+   "sep": 7.973490994911024
+  }
+ ],
+ "ir": null,
+ "B0": "NO-IR-SOURCE",
+ "tmass": null,
+ "B2": {
+  "status": "N/A (outside Legacy footprint)"
+ },
+ "B6": {
+  "FIRST": {
+   "n": 0,
+   "hits": []
+  },
+  "NVSS": {
+   "n": 0,
+   "hits": []
+  },
+  "VLASS": {
+   "n": 0,
+   "hits": []
+  },
+  "LoTSS-DR2": {
+   "n": 0,
+   "hits": []
+  },
+  "RACS-low": {
+   "n": 0,
+   "hits": []
+  }
+ },
+ "B7": {
+  "simbad": [],
+  "ned": [
+   [
+    "WISEA J061548.85+163521.2",
+    "",
+    null,
+    7.99
+   ],
+   [
+    "2MASS J06154884+1635217",
+    "",
+    null,
+    8.43
+   ]
+  ],
+  "CottenSong2016": 0,
+  "MartonWISE_YSO": 0,
+  "SPICY": 0,
+  "VSX": 0
+ }
+}

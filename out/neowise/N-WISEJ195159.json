@@ -1,0 +1,22 @@
+{
+ "target": "N-WISEJ195159",
+ "n_controls": 30,
+ "w1": {
+  "ptp": 3.182633876800537,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.02394196391105652,
+  "threshold": 0.061719417572021484,
+  "percentile": 100.0,
+  "variable": true
+ },
+ "w2": {
+  "ptp": 4.0589094161987305,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.03819367289543152,
+  "threshold": 0.06383144855499268,
+  "percentile": 100.0,
+  "variable": true
+ }
+}

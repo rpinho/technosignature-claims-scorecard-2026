@@ -1,0 +1,22 @@
+{
+ "target": "Hestia-1",
+ "n_controls": 11,
+ "w1": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 11,
+  "controls_median": 0.020718932151794434,
+  "threshold": 0.04373365640640259,
+  "percentile": null,
+  "variable": null
+ },
+ "w2": {
+  "ptp": null,
+  "n_visits": 0,
+  "controls_n": 11,
+  "controls_median": 0.03492075204849243,
+  "threshold": 0.04693436622619629,
+  "percentile": null,
+  "variable": null
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "target": "N-6308812594204740352",
+ "n_controls": 13,
+ "w1": {
+  "ptp": 0.08991900086402893,
+  "n_visits": 22,
+  "controls_n": 13,
+  "controls_median": 0.023969590663909912,
+  "threshold": 0.03940713405609131,
+  "percentile": 100.0,
+  "variable": true
+ },
+ "w2": {
+  "ptp": 0.15742971003055573,
+  "n_visits": 22,
+  "controls_n": 13,
+  "controls_median": 0.06206619739532471,
+  "threshold": 0.0728239044547081,
+  "percentile": 100.0,
+  "variable": true
+ }
+}

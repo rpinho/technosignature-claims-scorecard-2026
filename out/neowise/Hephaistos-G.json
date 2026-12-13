@@ -1,0 +1,22 @@
+{
+ "target": "Hephaistos-G",
+ "n_controls": 30,
+ "w1": {
+  "ptp": 0.06766277551651001,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.05729609727859497,
+  "threshold": 0.09098029136657715,
+  "percentile": 86.66666666666667,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.0980575680732727,
+  "n_visits": 21,
+  "controls_n": 30,
+  "controls_median": 0.11590465158224106,
+  "threshold": 0.21417315304279327,
+  "percentile": 20.0,
+  "variable": false
+ }
+}

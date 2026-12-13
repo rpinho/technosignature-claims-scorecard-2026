@@ -1,0 +1,22 @@
+{
+ "target": "chief-1",
+ "n_controls": 17,
+ "w1": {
+  "ptp": 0.02569478750228882,
+  "n_visits": 21,
+  "controls_n": 17,
+  "controls_median": 0.019333958625793457,
+  "threshold": 0.06140667200088501,
+  "percentile": 82.35294117647058,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.05427265167236328,
+  "n_visits": 21,
+  "controls_n": 17,
+  "controls_median": 0.04158341884613037,
+  "threshold": 0.06554794311523438,
+  "percentile": 88.23529411764706,
+  "variable": false
+ }
+}

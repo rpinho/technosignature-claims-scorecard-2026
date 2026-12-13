@@ -1,0 +1,13 @@
+target,residual_class,note
+Lehmann-1376763865657488512,HIDDEN-SOURCE,"extended residual ~2-3 arcsec NE plus knot SE of star; unmodelled by Tractor; matches the galaxy reported for this case"
+Hephaistos-E,HIDDEN-SOURCE?,"compact residual within ~1 arcsec of the star core, asymmetric; possible blended faint source"
+chief-2,HIDDEN-SOURCE,"compact residual source ~3-4 arcsec S of star; consistent with the duplicate Tractor model (D6)"
+ELG-4,UNINFORMATIVE-SATURATED,"bleed trail and halo; residual dominated by saturation"
+Hestia-2,UNINFORMATIVE-SATURATED,"bleed trail and halo"
+chief-1,UNINFORMATIVE-SATURATED,"bleed trail and halo"
+N-6308812594204740352,UNINFORMATIVE-SATURATED,"bleed trail, diffraction spikes"
+N-4404112795931977984,UNINFORMATIVE-SATURATED,"bleed trail, diffraction spikes"
+N-TYC1924-1119-1,UNINFORMATIVE-SATURATED,"over-subtracted bright star"
+ELG-1,CLEAN,"only core PSF mismatch"
+Hephaistos-C,CLEAN,"only core PSF mismatch"
+chief-3,CLEAN-BUT-NEIGHBOUR,"star residual clean; large extended galaxy ~10-15 arcsec NW in the optical image, inside the W3/W4 beam wings"

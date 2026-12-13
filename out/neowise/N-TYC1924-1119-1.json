@@ -1,0 +1,22 @@
+{
+ "target": "N-TYC1924-1119-1",
+ "n_controls": 12,
+ "w1": {
+  "ptp": 0.032207831740379333,
+  "n_visits": 20,
+  "controls_n": 12,
+  "controls_median": 0.016822906211018562,
+  "threshold": 0.023953020572662354,
+  "percentile": 100.0,
+  "variable": true
+ },
+ "w2": {
+  "ptp": 0.05008561536669731,
+  "n_visits": 20,
+  "controls_n": 12,
+  "controls_median": 0.028710102662444115,
+  "threshold": 0.04131615161895752,
+  "percentile": 100.0,
+  "variable": true
+ }
+}

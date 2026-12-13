@@ -1,0 +1,9 @@
+ELG-1 19 B0 {'base': 'Ks', 'phot_w3': 11.92, 'phot_w4': 11.76, 'chi_w3': 20.04, 'ratio_w3': 5.41, 'chi_w4': 5.8, 'ratio_w4': 23.31, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+ELG-2 19 B0 {'reproduced': None, 'note': 'N/A galaxy'}
+ELG-3 18 B0 {'reproduced': None, 'note': 'N/A galaxy'}
+ELG-4 20 B0 {'base': 'Ks', 'phot_w3': 9.99, 'phot_w4': 9.9, 'chi_w3': 23.29, 'ratio_w3': 2.89, 'chi_w4': 16.95, 'ratio_w4': 21.38, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+ELG-5 62 B0 {'base': 'Ks', 'phot_w3': 10.83, 'phot_w4': 10.71, 'chi_w3': 10.05, 'ratio_w3': 1.96, 'chi_w4': 6.44, 'ratio_w4': 10.84, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+Hestia-1 62 B0 {'base': 'Ks', 'phot_w3': 10.27, 'phot_w4': 10.18, 'chi_w3': 23.34, 'ratio_w3': 3.77, 'chi_w4': 4.44, 'ratio_w4': 10.31, 'reproduced': True, 'excess_bands': ['w3']}
+Hestia-2 31 B0 {'base': 'Ks', 'phot_w3': 10.9, 'phot_w4': 10.82, 'chi_w3': 34.91, 'ratio_w3': 7.55, 'chi_w4': 10.23, 'ratio_w4': 25.76, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+Lehmann-1376763865657488512 25 B0 {'base': 'Ks', 'phot_w3': 10.98, 'phot_w4': 10.82, 'chi_w3': 11.44, 'ratio_w3': 2.15, 'chi_w4': 4.03, 'ratio_w4': 7.82, 'reproduced': True, 'excess_bands': ['w3']}
+CoRoT-102631100 69 B0 {'base': 'Ks', 'phot_w3': 12.26, 'phot_w4': 12.2, 'chi_w3': 28.48, 'ratio_w3': 19.0, 'chi_w4': 18.99, 'ratio_w4': 339.64, 'reproduced': True, 'excess_bands': ['w3', 'w4']}

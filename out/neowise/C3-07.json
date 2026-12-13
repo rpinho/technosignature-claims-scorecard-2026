@@ -1,0 +1,22 @@
+{
+ "target": "C3-07",
+ "n_controls": 29,
+ "w1": {
+  "ptp": 0.051272809505462646,
+  "n_visits": 21,
+  "controls_n": 29,
+  "controls_median": 0.04352116584777832,
+  "threshold": 0.07606178522109985,
+  "percentile": 72.41379310344827,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.1160539984703064,
+  "n_visits": 21,
+  "controls_n": 29,
+  "controls_median": 0.09564283490180969,
+  "threshold": 0.16452789306640625,
+  "percentile": 75.86206896551724,
+  "variable": false
+ }
+}

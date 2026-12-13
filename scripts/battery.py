@@ -228,6 +228,8 @@ def run(t):
         R['B0'] = b0
     elif galaxy:
         R['B0'] = {'reproduced': None, 'note': 'N/A galaxy'}
+    elif ir:   # D5: no Gaia star -> no photosphere model
+        R['B0'] = {'reproduced': None, 'note': 'N/A no Gaia DR3 star within 2"'}
     # B1
     if ir:
         cc, ph = ir['cc_flags'], ir['ph_qual']

@@ -62,7 +62,8 @@
   "ratio_w3": 1.0738107329435742,
   "chi_w4": null,
   "reproduced": false,
-  "excess_bands": []
+  "excess_bands": [],
+  "E_bprp": 0.0
  },
  "B1": {
   "cc_w3": "0",
@@ -211,5 +212,15 @@
   "MartonWISE_YSO": 0,
   "SPICY": 0,
   "VSX": 0
+ },
+ "B0_raw": {
+  "base": "Ks",
+  "phot_w3": 11.41331979376811,
+  "phot_w4": 11.251878470001394,
+  "chi_w3": 0.577216894424051,
+  "ratio_w3": 1.0738107329435742,
+  "chi_w4": null,
+  "reproduced": false,
+  "excess_bands": []
  }
 }

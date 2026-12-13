@@ -1,0 +1,22 @@
+{
+ "target": "Lehmann-1376763865657488512",
+ "n_controls": 8,
+ "w1": {
+  "ptp": 0.021675050258636475,
+  "n_visits": 22,
+  "controls_n": 8,
+  "controls_median": 0.022539494559168816,
+  "threshold": 0.029927190393209457,
+  "percentile": 37.5,
+  "variable": false
+ },
+ "w2": {
+  "ptp": 0.08046795427799225,
+  "n_visits": 22,
+  "controls_n": 8,
+  "controls_median": 0.07037682086229324,
+  "threshold": 0.08398312330245972,
+  "percentile": 87.5,
+  "variable": false
+ }
+}

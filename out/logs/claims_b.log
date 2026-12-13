@@ -1,0 +1,10 @@
+Hephaistos-A 26 B0 {'base': 'Ks', 'phot_w3': 11.72, 'phot_w4': 11.54, 'chi_w3': 17.39, 'ratio_w3': 4.77, 'chi_w4': 16.24, 'ratio_w4': 77.92, 'reproduced': True, 'excess_bands': ['w3', 'w4']}
+Hephaistos-B 25 B0 {'base': 'Ks', 'phot_w3': 13.71, 'phot_w4': 13.55, 'chi_w3': 12.58, 'ratio_w3': 10.63, 'chi_w4': 3.75, 'ratio_w4': 64.04, 'reproduced': True, 'excess_bands': ['w3']}
+Hephaistos-C 22 B0 {'base': 'Ks', 'phot_w3': 14.03, 'phot_w4': 13.8, 'chi_w3': 9.71, 'ratio_w3': 12.77, 'chi_w4': 4.97, 'ratio_w4': 137.5, 'reproduced': True, 'excess_bands': ['w3']}
+Hephaistos-D 61 B0 {'base': 'Ks', 'phot_w3': 13.75, 'phot_w4': 13.6, 'chi_w3': 9.83, 'ratio_w3': 17.22, 'chi_w4': 4.76, 'ratio_w4': 204.08, 'reproduced': True, 'excess_bands': ['w3']}
+Hephaistos-E 56 B0 {'base': 'Ks', 'phot_w3': 13.29, 'phot_w4': 13.2, 'chi_w3': 9.19, 'ratio_w3': 9.13, 'chi_w4': 3.59, 'ratio_w4': 83.47, 'reproduced': True, 'excess_bands': ['w3']}
+Hephaistos-F 48 B0 {'base': 'Ks', 'phot_w3': 12.61, 'phot_w4': 12.49, 'chi_w3': 3.12, 'ratio_w3': 2.25, 'chi_w4': 4.36, 'ratio_w4': 39.56, 'reproduced': False, 'excess_bands': []}
+Hephaistos-G 30 B0 {'base': 'Ks', 'phot_w3': 12.72, 'phot_w4': 12.61, 'chi_w3': 3.34, 'ratio_w3': 3.06, 'chi_w4': 3.44, 'ratio_w4': 54.34, 'reproduced': False, 'excess_bands': []}
+Hephaistos-H 90 B0 {'base': 'Ks', 'phot_w3': 13.45, 'phot_w4': 13.34, 'chi_w3': 1.69, 'ratio_w3': 3.28, 'chi_w4': 3.22, 'ratio_w4': 86.31, 'reproduced': False, 'excess_bands': []}
+Hephaistos-I 36 B0 {'base': 'Ks', 'phot_w3': 13.18, 'phot_w4': 13.0, 'chi_w3': 1.33, 'ratio_w3': 2.22, 'chi_w4': 3.28, 'ratio_w4': 63.71, 'reproduced': False, 'excess_bands': []}
+Hephaistos-J 62 B0 {'base': 'Ks', 'phot_w3': 12.47, 'phot_w4': 12.36, 'chi_w3': 0.84, 'ratio_w3': 1.62, 'chi_w4': 2.76, 'ratio_w4': 43.22, 'reproduced': False, 'excess_bands': []}
